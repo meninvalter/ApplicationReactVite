@@ -1,0 +1,141 @@
+/* Reset e fonte */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+/* Container principal */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Layout em grid */
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  flex: 1 1 400px;
+}
+
+/* Inputs */
+input {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  outline: none;
+}
+
+/* Botões */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button i {
+  font-size: 14px;
+}
+
+/* Botões específicos */
+button.save {
+  background-color: #4CAF50;
+  color: white;
+}
+button.save:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+button.cancel {
+  background-color: #f0f0f0;
+  color: #333;
+}
+button.cancel:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.05);
+}
+
+button.edit {
+  background-color: #2196F3;
+  color: white;
+}
+button.edit:hover {
+  background-color: #1976D2;
+  transform: scale(1.05);
+}
+
+button.delete {
+  background-color: #f44336;
+  color: white;
+}
+button.delete:hover {
+  background-color: #d32f2f;
+  transform: scale(1.05);
+}
+
+button.login {
+  background-color: #4CAF50;
+  color: white;
+  width: 100%;
+}
+button.login:hover {
+  background-color: #45a049;
+  transform: scale(1.02);
+}
+
+button.logout {
+  background-color: #f44336;
+  color: white;
+  margin-bottom: 20px;
+}
+button.logout:hover {
+  background-color: #d32f2f;
+  transform: scale(1.02);
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+table th, table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Mensagens de feedback via toast já estilizadas pelo próprio Toastify */
